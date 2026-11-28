@@ -1,0 +1,20 @@
+{
+  "name": "bootdev-learn-typescript",
+  "version": "0.1.0",
+  "description": "Lessons and homework for the Boot.dev \"Learn TypeScript\" course",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "bootdev",
+    "typescript",
+    "pnpm"
+  ],
+  "author": "Keming He",
+  "license": "MIT",
+  "packageManager": "pnpm@10.26.1",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
