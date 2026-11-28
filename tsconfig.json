@@ -1,7 +1,11 @@
 {
   "compilerOptions": {
-    "lib": ["ESNext"],
-    "target": "esnext",
-    "strict": false
+    "lib": ["DOM", "DOM.Iterable", "ESNext"], // DOM(.Iterable) are browser APIs
+    "strict": true,
+    "skipLibCheck": true, // Skip node_moules type check
+    "verbatimModuleSyntax": true, // Force "import type" syntax
+    "moduleDetection": "force", // Treat everything as module
+    "noUncheckedIndexedAccess": true, // Add "undefined" to idx access types
+    "target": "esnext"
   }
 }

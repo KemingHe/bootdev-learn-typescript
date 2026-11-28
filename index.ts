@@ -1,10 +1,10 @@
-function welcome(name: string) {
+function welcome(name: string): string {
   return `Hello, ${name.toLowerCase()}`;
 }
 
 function main(): void {
   const projectName = "support.ai";
-  welcome(projectName);
+  console.log(welcome(projectName));
 }
 
 main();

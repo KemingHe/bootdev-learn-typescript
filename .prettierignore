@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+out/
+coverage/
+
+# TypeScript build artifacts
+*.tsbuildinfo
+
+# Bundled or minified files
+*.min.js
+*.min.css
+
+# Generated files
+# Add project-specific generated directories here, such as:
+# generated/
+# src/api/generated/
+
+# Package manager files
+# Lockfiles are usually already ignored only if your project policy requires it.
+# Uncomment if you intentionally don't want Prettier to format them:
+pnpm-lock.yaml
+
+# Framework and tool caches
+.next/
+.nuxt/
+.svelte-kit/
+.turbo/
+.cache/
+.parcel-cache/
+.vite/
+
+# Logs
+*.log
+
+# Environment files
+.env
+.env.*
+
+# Keep example environment files eligible for formatting
+!.env.example
+
+# OS and editor noise
+.DS_Store
+.idea/
+.vscode/
+
+# Third-party or vendored code
+vendor/
