@@ -2,6 +2,11 @@
 
 Lessons and homework for the Boot.dev "Learn TypeScript" course
 
+## Prerequisites
+
+1. Install [`nvm` to manage Node.js](https://nodejs.org/en/download)
+2. Install [`pnpm` as package manager](https://pnpm.io/installation)
+
 ## Set Up
 
 1. `pnpm install` - install prod and dev dependencies
