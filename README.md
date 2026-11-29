@@ -11,7 +11,7 @@ Lessons and homework for the Boot.dev "Learn TypeScript" course
 
 1. `pnpm install` - install prod and dev dependencies
 2. `pnpm exec tsc` - build `index.js`
-3. `node ./index.js` run build
+3. `pnpm dlx http-server .` - run build
 
 ## Format (Write)
 

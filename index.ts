@@ -1,10 +1,5 @@
-function welcome(name: string): string {
-  return `Hello, ${name.toLowerCase()}`;
-}
+const button = document.getElementById("enable-button")!;
 
-function main(): void {
-  const projectName = "support.ai";
-  console.log(welcome(projectName));
-}
-
-main();
+button.addEventListener("click", () => {
+  window.supportAI.enableAutoReply();
+});
