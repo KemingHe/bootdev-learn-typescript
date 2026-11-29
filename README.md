@@ -1,4 +1,11 @@
-# bootdev-learn-typescript
+# ⚠️ [Archived] ⚠️ README - bootdev-learn-typescript
+
+> [!WARNING]
+>
+> This repository is archived and no longer maintained.
+>
+> - **Archived**: 2026-11-28 by [@KemingHe](https://github.com/KemingHe)
+> - **Archive Reason**: Author has completed the `Learn Typescript` course
 
 Lessons and homework for the Boot.dev "Learn TypeScript" course
 
